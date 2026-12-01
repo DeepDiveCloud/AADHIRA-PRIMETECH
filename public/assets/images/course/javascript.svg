@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="jsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c190a"/>
+      <stop offset="50%" stop-color="#2a240e"/>
+      <stop offset="100%" stop-color="#3b3212"/>
+    </linearGradient>
+    <linearGradient id="jsYellow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#fde047"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="360" fill="url(#jsBg)"/>
+  
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <line x1="80" y1="0" x2="80" y2="360"/>
+    <line x1="180" y1="0" x2="180" y2="360"/>
+    <line x1="280" y1="0" x2="280" y2="360"/>
+    <line x1="380" y1="0" x2="380" y2="360"/>
+    <line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="0" y1="80" x2="600" y2="80"/>
+    <line x1="0" y1="180" x2="600" y2="180"/>
+    <line x1="0" y1="280" x2="600" y2="280"/>
+  </g>
+  
+  <circle cx="480" cy="180" r="110" fill="#eab308" opacity="0.12" filter="blur(30px)"/>
+  
+  <!-- Code Editor Window -->
+  <rect x="320" y="65" width="250" height="230" rx="14" fill="#0d1117" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+  <!-- Window dots -->
+  <circle cx="340" cy="85" r="5" fill="#f87171"/>
+  <circle cx="355" cy="85" r="5" fill="#fbbf24"/>
+  <circle cx="370" cy="85" r="5" fill="#4ade80"/>
+  <line x1="320" y1="102" x2="570" y2="102" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+  
+  <!-- Code Lines -->
+  <text x="340" y="130" fill="#f43f5e" font-family="'Courier New', monospace" font-size="12" font-weight="700">const <tspan fill="#60a5fa">fetchData</tspan> = <tspan fill="#f59e0b">async</tspan>() =&gt; {</text>
+  <text x="355" y="155" fill="#94a3b8" font-family="'Courier New', monospace" font-size="12">  const res = <tspan fill="#f59e0b">await</tspan> api();</text>
+  <text x="355" y="180" fill="#94a3b8" font-family="'Courier New', monospace" font-size="12">  const data = <tspan fill="#f59e0b">await</tspan> res.json();</text>
+  <text x="355" y="205" fill="#4ade80" font-family="'Courier New', monospace" font-size="12">  renderUI(data.results);</text>
+  <text x="340" y="230" fill="#f43f5e" font-family="'Courier New', monospace" font-size="12">};</text>
+  <text x="340" y="260" fill="#38bdf8" font-family="'Courier New', monospace" font-size="12">// Modern ES6+ Mastery</text>
+  
+  <!-- JS Logo Badge -->
+  <rect x="45" y="75" width="70" height="70" rx="14" fill="#facc15"/>
+  <text x="75" y="130" fill="#000" font-family="'Poppins', sans-serif" font-size="44" font-weight="900">JS</text>
+  
+  <!-- Text -->
+  <text x="45" y="185" fill="url(#jsYellow)" font-family="'Poppins', sans-serif" font-size="28" font-weight="800">JAVASCRIPT</text>
+  <text x="45" y="215" fill="#e2e8f0" font-family="'Poppins', sans-serif" font-size="15" font-weight="600">Modern ES6+, DOM & APIs</text>
+  <text x="45" y="240" fill="#94a3b8" font-family="'Poppins', sans-serif" font-size="13">Async/Await • JSON • Fetch • Real Projects</text>
+  
+  <rect x="45" y="265" width="135" height="28" rx="14" fill="rgba(234,179,8,0.2)" stroke="#eab308" stroke-width="1"/>
+  <text x="60" y="284" fill="#fde047" font-family="'Poppins', sans-serif" font-size="11" font-weight="700">CORE TECH</text>
+</svg>

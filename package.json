@@ -1,0 +1,39 @@
+{
+  "name": "aadhira-primetech",
+  "version": "1.0.0",
+  "description": "Aadhira Primetech IT Training Institute - React & Tailwind CSS",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DeepDiveCloud/AADHIRA-PRIMETECH.git"
+  },
+  "keywords": [
+    "react",
+    "tailwindcss",
+    "vite",
+    "aadhira-primetech"
+  ],
+  "author": "Aadhira Primetech",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DeepDiveCloud/AADHIRA-PRIMETECH/issues"
+  },
+  "homepage": "https://github.com/DeepDiveCloud/AADHIRA-PRIMETECH#readme",
+  "dependencies": {
+    "lucide-react": "^1.85.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.0"
+  }
+}
